@@ -1,0 +1,20 @@
+{
+  "name": "agent_coach_cli",
+  "package": "agent-coach-cli",
+  "version": "1.0.0",
+  "title": "مكتبة agent_coach_cli للغة APL",
+  "description": "مكتبة agentcoach للغة APL. كلمات عربية للغة APL تلف حزمة agentcoach.",
+  "entry": "agent_coach_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent-coach-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_coach_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_coach_cli"
+}
