@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agent_coach_cli للغة APL
 
 مكتبة agentcoach للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agentcoach`.
